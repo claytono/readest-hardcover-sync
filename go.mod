@@ -3,7 +3,7 @@ module github.com/claytono/readest-hardcover-sync
 go 1.27.0
 
 require (
-	github.com/chromedp/chromedp v0.23.1
+	github.com/chromedp/chromedp v0.24.0
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/time v0.16.0
 )
