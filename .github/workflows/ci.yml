@@ -24,7 +24,7 @@ jobs:
           authToken: ${{ secrets.CACHIX_AUTH_TOKEN }}
 
       - name: Cache pre-commit
-        uses: claytono/github-actions/pre-commit-cache@c484399dc7b5dbcaff4781226cf18a3a8068f281 # main
+        uses: claytono/github-actions/pre-commit-cache@2fbcce1fd46c9870a978a626467a58ed05f06924 # main
 
       - name: Lint
         run: nix develop --command task lint
