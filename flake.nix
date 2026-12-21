@@ -27,10 +27,10 @@
           repo = "go-test-coverage";
           rev = "v${version}";
           name = "go-test-coverage-${version}-source";
-          hash = "sha256-UCsgO041+1kFq2dkplYtzd2ml9BuAZR44UAbEIaBSQQ=";
+          hash = "sha256-EbHtwJ6j9VdQYBzUmh03IH14n4Cs25/m5NfYq5c3xX8=";
         };
 
-        vendorHash = "sha256-bhRprQCWk69p+PknwsKRHTAKnKoLO7nnaWLfmFu/0ZA=";
+        vendorHash = "sha256-BxA4JRbl7JDzhIh+sAetRdXHfurUjHG5yQ8P3lj34uA=";
 
         # The vendored modules' store path depends only on their name and
         # vendorHash, so after a version bump a cached copy built from the old
